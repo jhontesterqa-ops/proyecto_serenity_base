@@ -1,0 +1,3 @@
+com/ejemplo/proyecto_serenity_base/userinterface/HomePage.class
+com/ejemplo/proyecto_serenity_base/stepdefinitions/LoginStepDefinition.class
+com/ejemplo/proyecto_serenity_base/tasks/OpenBrowser.class
